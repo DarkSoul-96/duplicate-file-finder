@@ -1,5 +1,7 @@
 # Duplicate File Finder 🔍
 
+[![CI](https://github.com/DarkSoul-96/duplicate-file-finder/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/duplicate-file-finder/actions/workflows/ci.yml)
+
 A tiny, dependency-free Python tool that finds duplicate files by **content**
 (SHA-256), not by name. It is **read-only** — it never deletes or moves
 anything; it just shows you the groups so you can decide.
